@@ -7,6 +7,7 @@ This mod currently fixes a small number of bugs
 - Fixes a bug where achievements in guildmaster mode would not be counted correctly
 - Fixes a bug that would cause modded save files to be named incorrectly and "disappear"
 - Fixes a crash that would happen if a summon tried to summon
+- Fixes Guildmaster campaigns hanging indefinitely while loading on macOS
 - Enables the debug menu when started with `-debug`
 
 ## Known Issues
